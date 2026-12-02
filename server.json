@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.huntcuttin/blippd",
+  "title": "Blippd",
+  "description": "Game release times and prices on the Nintendo eShop, Xbox, PlayStation and Steam.",
+  "repository": {
+    "url": "https://github.com/huntcuttin/blippd-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.blippd.app/developers#mcp",
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.blippd.app/api/mcp"
+    }
+  ]
+}
